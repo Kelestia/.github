@@ -1,0 +1,55 @@
+name: Bug report
+description: Report a problem in a Kelestia repository
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a problem. Please fill in the fields below.
+
+        Do not use this form for security vulnerabilities. Email hello@krithiv.dev instead.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where did this happen?
+      options:
+        - Public site
+        - Documentation
+        - This repository
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Walk through the steps in order.
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Page, file, or command
+      description: A URL, file path, or command helps if you have one.
+  - type: textarea
+    id: extra
+    attributes:
+      label: Additional context
+      description: Screenshots, browser, or anything else that helps.
