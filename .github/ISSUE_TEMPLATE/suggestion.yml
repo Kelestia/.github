@@ -1,0 +1,37 @@
+name: Suggestion
+description: Suggest an idea or improvement
+title: "[Suggestion]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the suggestion. Please describe the idea clearly.
+  - type: dropdown
+    id: area
+    attributes:
+      label: What does this relate to?
+      options:
+        - Public site
+        - Documentation
+        - This repository
+        - Community
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What are you suggesting?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why would this help?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives you considered
